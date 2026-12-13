@@ -1,0 +1,220 @@
+id,language,answer,old clue,proposed clue,confidence,note
+shona-mwana,Shona,mwana,Mwana muduku ari kumba,Munhu muduku anogara navabereki,high,Answer word removed. A small person who lives with their parents.
+shona-mukoma,Shona,mukoma,Mukoma wangu ari kukura,Hanzvadzi yakakura pane iwe,high,"Answer word removed. Older sibling, the usual paraphrase of mukoma."
+shona-ambuya,Shona,ambuya,Ambuya vanoita sadza,Amai vababa kana vaamai vako,med,"Grandmother, matching the gloss. Ambuya can also mean mother-in-law; confirm the clue should stay on grandmother."
+shona-sekuru,Shona,sekuru,Sekuru vane ngano,Baba vabereki vako,med,Gloss is grandfather and maternal uncle. This clue is the grandfather sense only.
+shona-tete,Shona,tete,Tete vanofarira vana,Hanzvadzi yechikadzi yababa vako,high,Father's sister. Specifies mukadzi so it is not a brother.
+shona-mudzimai,Shona,mudzimai,Mudzimai wake anoimba,Mukadzi akaroorwa,high,"Wife, not any woman. Mukadzi here is a different word."
+shona-murume,Shona,murume,Murume wake anoshandira,Munhu anoroora mukadzi,med,Targets the husband sense. Murume also means man; confirm this is narrow enough.
+shona-mhuri,Shona,mhuri,Mhuri yangu ine vanhu,Vabereki navana vanogara pamwe,high,Answer word removed. Parents and children living together.
+shona-muzukuru,Shona,muzukuru,Muzukuru wangu ane makore gumi,Mwana womwana wako kana wehanzvadzi yako,med,"Covers grandchild and niece or nephew, both usual senses of muzukuru."
+shona-muroora,Shona,muroora,Muroora wake anoita basa,Mukadzi womwanakomana wako,high,Daughter-in-law.
+shona-hanzvadzi,Shona,hanzvadzi,Hanzvadzi yangu iri kuchikoro,Akaberekerwa navabereki vako,high,A sibling: born to your parents.
+shona-mombe,Shona,mombe,Mombe inodya uswa,Mhuka inodya uswa inokamwa,high,Cow: grazes and is milked. Answer word removed.
+shona-imbwa,Shona,imbwa,Imbwa inoruma,Mhuka inoruma inochengeta imba,high,Dog: bites and guards the house.
+shona-katsi,Shona,katsi,Katsi inobata mbeva,Mhuka diki inobata mbeva,high,Cat that catches mice.
+shona-shiri,Shona,shiri,Shiri inobhururuka,Chine mapapiro chinobhururuka,high,A bird: has wings and flies.
+shona-shumba,Shona,shumba,Shumba inyama yesango,Ishe yemhuka dzesango,high,Old clue 'inyama yesango' was ungrammatical. This is the usual praise: chief of the bush animals.
+shona-nzou,Shona,nzou,Nzou ine mhino refu,Mhuka huru ine mhino refu,high,Elephant. Mhino here is the trunk.
+shona-mbudzi,Shona,mbudzi,Mbudzi inodya mashizha,Chipfuwo chinodya mashizha chine nyanga,high,Goat: a horned animal that browses leaves.
+shona-huku,Shona,huku,Huku inobereka mazai,Inogara mudanga ichibereka mazai,high,"Chicken in the run, laying eggs."
+shona-mbeva,Shona,mbeva,Mbeva inobva muimba,Chipuka chidiki chinogara muimba,high,Mouse or rat that lives in the house.
+shona-nguruve,Shona,nguruve,Nguruve inofarira matope,Inofarira matope ine muromo murefu,high,Pig: likes mud and has a long snout.
+shona-tsuro,Shona,tsuro,Tsuro inomhanya,Mhuka ine nzeve refu inomhanya,high,"Hare or rabbit: long ears, runs."
+shona-hove,Shona,hove,Hove dzinogara mumvura,Dzinogara mumvura dzine zvikwapa,high,"Fish. Plural concord, since hove is usually plural."
+shona-gudo,Shona,gudo,Gudo rinogara pamawere,Rinogara pamawere rine chiso semunhu,high,"Baboon on the cliffs, with a human-like face. Class 5 concord."
+shona-soko,Shona,soko,Soko rinogara mumiti,Rinogara mumiti rine muswe murefu,low,"REVIEW: glossed monkey, but soko often means word or totem, and monkey is often tsoko. Clue follows the stored gloss. Confirm the headword before this ships."
+shona-sadza,Shona,sadza,Sadza ndicho chikafu chedu,Chakukora chinobikwa nechibage,high,"Stiff maize porridge, without naming it."
+shona-nyama,Shona,nyama,Nyama yemombe inonaka,Inobikwa inobva kumhuka,high,Meat from an animal.
+shona-muriwo,Shona,muriwo,Muriwo unodya madekwana,Unodyiwa nesadza,high,Old clue said the relish eats (unodya). People eat it: unodyiwa.
+shona-dovi,Shona,dovi,Dovi rinoitwa nenzungu,Rinoitwa nenzungu rinonanzva,high,"Peanut butter: made from groundnuts, it is sticky."
+shona-chibage,Shona,chibage,Chibage chinoitwa sadza,Chinoitwa sadza chinokura mumunda,high,"Maize, the crop sadza is made from."
+shona-mazai,Shona,mazai,Mazai ehuku anochekwa,Anoberekwa nehuku,high,Eggs laid by a hen.
+shona-mukaka,Shona,mukaka,Mukaka unobva kumombe,"Unobva kumombe, muchena",high,"Milk from a cow, white."
+shona-bota,Shona,bota,Bota rinoitwa mangwanani,"Rinodyiwa mangwanani, harina kukora",high,"Thin morning porridge, not thick like sadza. Keeps the earlier mangwanani fix."
+shona-nyimo,Shona,nyimo,Nyimo dzinobikwa,Dzinocherwa pasi dzichibikwa,med,Bambara nuts are dug up and boiled. Confirm this cannot be answered as nzungu.
+shona-muti,Shona,muti,Muti une mashizha,Une mashizha nemapazi,high,A tree: leaves and branches.
+shona-nyika,Shona,nyika,Nyika yedu inonaka,Nzvimbo ine vanhu nemiganhu,high,"Country or land, with people and borders."
+shona-rwizi,Shona,rwizi,Rwizi runoyerera,Mvura inoyerera ichienda kure,high,A river: water flowing away.
+shona-denga,Shona,denga,Denga rine nyeredzi,"Pamusoro pedu, pane nyeredzi",high,The sky above us.
+shona-zuva,Shona,zuva,Zuva rinobuda mangwanani,Rinobuda mangwanani richipa chiedza,high,The sun. It also means day; this clue is the sun sense.
+shona-mwedzi,Shona,mwedzi,Mwedzi unoonekwa usiku,Unoonekwa usiku uchivheneka,med,"Moon, the child sense. Mwedzi also means month."
+shona-nyeredzi,Shona,nyeredzi,Nyeredzi dzinokwira usiku,Dzinovheneka usiku mudenga,high,Stars shining at night.
+shona-mvura,Shona,mvura,Mvura inaya kubva denga,Inonwiwa uye inaya kubva mudenga,high,"Covers both glosses: water you drink, and rain from the sky."
+shona-moto,Shona,moto,Moto unopisa zvakanyanya,Unopisa uye unovheneka,high,Fire: hot and bright.
+shona-guruva,Shona,guruva,Guruva rinomuka pasi,Rinokwidzwa nemhepo kubva pasi,high,Dust lifted off the ground by the wind.
+shona-jani,Shona,jani,Jani remusango,Chakasvibirira chinotumbuka pamuti,low,REVIEW: leaf is usually shizha; jani is colloquial. Clue describes a green leaf without using either word. Confirm the headword should stay jani.
+shona-dombo,Shona,dombo,Dombo guru rine simba,Guru rakaoma riri pasi,high,A rock or boulder. Class 5 concord.
+shona-mhepo,Shona,mhepo,Mhepo inobhururuka,Inofamba isingaonekwe,high,Wind: it moves and you cannot see it.
+shona-gomo,Shona,gomo,Gomo redu rine chando,Nzvimbo yakakwirira ine matombo,high,A mountain or hill.
+shona-sango,Shona,sango,Sango rine miti mizhinji,Nzvimbo ine miti yakawanda,high,Forest or bush.
+shona-musha,Shona,musha,Musha wedu uri kunyika,Nzvimbo yekugara yevanhu vehukama,high,"A home village, where relatives live."
+shona-nzira,Shona,nzira,Nzira inoenda kumusha,Inofambwa kuenda kune imwe nzvimbo,high,A road or path.
+shona-guta,Shona,guta,Guta guru riri Harare,Nzvimbo huru ine dzimba zhinji,high,A city or town. Dropped the Harare giveaway so the clue stays general.
+shona-munda,Shona,munda,Munda une chibage,Nzvimbo inorimwa zvirimwa,high,A field where crops are grown.
+shona-chitoro,Shona,chitoro,Chitoro chine zvinhu zvakawanda,Nzvimbo inotengeswa zvinhu,high,A shop.
+shona-chipatara,Shona,chipatara,Chipatara chine chiremba,Nzvimbo inorapwa varwere,high,A hospital.
+shona-chechi,Shona,chechi,Chechi ine vanhu vekunamata,Nzvimbo inonamatirwa,high,A church.
+shona-bonde,Shona,bonde,Bonde rine uswa hurefu,Pakati pemakomo,high,"A valley, the land between hills."
+shona-musoro,Shona,musoro,Musoro ndewako,"Chiri pamusoro pemuviri, chine bvudzi",high,The head.
+shona-moyo,Shona,moyo,Moyo unorova nguva dzose,Unorova muchipfuva nguva dzose,high,"The heart, beating in the chest."
+shona-ruoko,Shona,ruoko,Ruoko rwunobata zvinhu,Runoshandiswa kubata zvinhu,high,Hand or arm.
+shona-gumbo,Shona,gumbo,Gumbo rinofambisa munhu,Rinoshandiswa kufamba,high,Leg or foot.
+shona-nzeve,Shona,nzeve,Nzeve dzinonzwa mazwi,Dzinonzwa mazwi,high,"Ears. Plural, matching the gloss."
+shona-muromo,Shona,muromo,Muromo unotaura mazwi,Unodya uye unotaura nawo,high,The mouth: you eat and speak with it.
+shona-mhino,Shona,mhino,Mhino inanhuhwirira,Inoshandiswa kunhuhwirira,high,The nose. Old clue 'inanhuhwirira' had a bad concord.
+shona-tsoka,Shona,tsoka,Tsoka dzinofamba pasi,Dzinotsika pasi pakufamba,high,Feet.
+shona-chipfuva,Shona,chipfuva,Chipfuva chine moyo mukati,"Pamberi pemuviri, moyo uri mukati",high,"The chest, with the heart inside."
+shona-bvudzi,Shona,bvudzi,Bvudzi riri pamusoro,"Rinokura pamusoro, rinogeiwa",high,Hair: it grows on the head and is cut.
+shona-mangwanani,Shona,mangwanani,Mangwanani tinosimuka,"Nguva yekumuka, zuva richibuda",high,"Morning, when you wake and the sun comes up."
+shona-masikati,Shona,masikati,Masikati zuva rinopisa,Nguva yezuva rakati pakati,high,"Afternoon, when the sun is high."
+shona-usiku,Shona,usiku,Usiku tinorara,"Nguva yekurara, zvakasviba",high,Night.
+shona-mangwana,Shona,mangwana,Mangwana tichaenda,Zuva rinotevera nhasi,high,Tomorrow. Does not use the lookalike mangwanani.
+shona-nezuro,Shona,nezuro,Nezuro takaenda,Zuva rakapfuura,high,Yesterday.
+shona-gore,Shona,gore,Gore rino rine mvura,Mwedzi gumi nembiri,high,A year: twelve months.
+shona-svondo,Shona,svondo,Svondo tinonamata,Mazuva manomwe,med,Gloss is week and Sunday. This clue is the week sense.
+shona-rudo,Shona,rudo,Rudo runobatanidza vanhu,Runoita vanhu vafarirane,high,Love.
+shona-unhu,Shona,unhu,Unhu ndohushamwari,Tsika yakanaka yomunhu,med,Good character. Hunhu and unhu are both said; confirm this phrasing.
+shona-simba,Shona,simba,Simba rinobva muMwari,Rinokubatsira kusimudza zvinorema,high,Strength. Kusimudza is a different word.
+shona-shamwari,Shona,shamwari,Shamwari yangu yakanaka,Munhu waunofamba naye uye unomuvimba,high,A friend you spend time with and trust.
+shona-rugare,Shona,rugare,Rugare runoda moyo,"Moyo wakadzikama, pasina hondo",high,Peace.
+shona-kutenda,Shona,kutenda,Kutenda kunofadza,Kuonga mumwe munhu kana Mwari,med,Gloss is gratitude and faith. This clue is the thanking sense.
+shona-imba,Shona,imba,Imba yedu ine makamuri,"Ine madziro, tinogara mukati",high,A house.
+shona-gonhi,Shona,gonhi,Gonhi riri kuvhurika,Rinovhurwa kuti upinde mukati,high,A door you open to go in.
+shona-hwindo,Shona,hwindo,Hwindo rine girimisi,Chiedza chinopinda naro,med,"A window. Dropped girimisi, which does not look like a real word for glass."
+shona-tafura,Shona,tafura,Tafura ine zvokudya,Inoiswa zvokudya pamusoro,high,A table.
+shona-chigaro,Shona,chigaro,Chigaro chinogara vanhu,Chinogarwa munhu,high,A chair.
+shona-mukombe,Shona,mukombe,Mukombe une mvura,Unonwiwa mvura nawo,high,A cup.
+shona-jiko,Shona,jiko,Jiko rinopisa nemoto,Pamusoro paro panopikwa,high,A stove or fireplace.
+shona-ndiro,Shona,ndiro,Ndiro ine sadza,Inoiswa sadza,high,A plate.
+shona-mubhedha,Shona,mubhedha,Mubhedha une mirinda,Unorara pamusoro pawo,high,A bed.
+shona-piri,Shona,piri,Piri ndiwo nhamba yechipiri,Nhamba inotevera imwe,high,"Two. Avoids chipiri, which would give the stem away."
+shona-tatu,Shona,tatu,Tatu ndiwo nhamba yechitatu,Nhamba iri pakati peimwe neina,high,Three.
+shona-shanu,Shona,shanu,Shanu ndiwo nhamba yechishanu,Nhamba yeminwe yeruoko rumwe,high,Five: the fingers of one hand.
+shona-tanhatu,Shona,tanhatu,Tanhatu ndiwo nhamba yechitanhatu,Nhamba inotevera shanu,high,Six.
+shona-nomwe,Shona,nomwe,Nomwe ndiwo nhamba yechinomwe,Nhamba inotevera tanhatu,high,Seven.
+shona-sere,Shona,sere,Sere ndiwo nhamba yechisere,Nhamba inotevera nomwe,high,Eight.
+shona-gumi,Shona,gumi,Gumi ndiwo nhamba yechigumi,Nhamba yeminwe yemaoko maviri,high,Ten: the fingers of both hands.
+shona-zana,Shona,zana,Zana ndiwo nhamba zana,Makumi gumi,high,One hundred.
+swahili-mama,Swahili,mama,Mama yangu anapenda familia,Mzazi wa kike,high,Mother.
+swahili-baba,Swahili,baba,Baba yangu anafanya kazi,Mzazi wa kiume,high,Father.
+swahili-mtoto,Swahili,mtoto,Mtoto mdogo anacheza,Mtu mdogo anayecheza,high,A child.
+swahili-kaka,Swahili,kaka,Kaka yangu ni mkubwa,Ndugu wa kiume mkubwa kuliko wewe,high,"Older brother, matching the gloss."
+swahili-dada,Swahili,dada,Dada yangu ni mzuri,Ndugu wa kike mkubwa kuliko wewe,high,Older sister.
+swahili-bibi,Swahili,bibi,Bibi yangu ana umri mkubwa,Mama wa mama au wa baba yako,high,Grandmother. The clue avoids the Mrs or lady sense.
+swahili-babu,Swahili,babu,Babu yangu ana nguvu,Baba wa mama au wa baba yako,high,Grandfather.
+swahili-shangazi,Swahili,shangazi,Shangazi yangu ni mpole,Dada wa baba yako,high,Father's sister.
+swahili-mjomba,Swahili,mjomba,Mjomba wangu ni mrefu,Kaka wa mama yako,high,Mother's brother.
+swahili-mke,Swahili,mke,Mke wake ni mzuri sana,Mwanamke aliyeolewa,high,A wife.
+swahili-mume,Swahili,mume,Mume wake anafanya kazi,Mwanaume aliyeoa,high,A husband.
+swahili-ndugu,Swahili,ndugu,Ndugu yangu yupo hapa,Mtu wa karibu wa familia yako,high,"Sibling or close relative, matching the gloss."
+swahili-mjukuu,Swahili,mjukuu,Mjukuu wangu ni mdogo,Mtoto wa mtoto wako,high,A grandchild.
+swahili-ng'ombe,Swahili,ng'ombe,Ng'ombe wangu ana nguvu,Mnyama mkubwa anayekamuliwa maziwa,high,A cow that is milked.
+swahili-mbwa,Swahili,mbwa,Mbwa wangu ni mzuri,Mnyama anayebweka na kulinda nyumba,high,A dog: barks and guards the house.
+swahili-paka,Swahili,paka,Paka anakimbia haraka,Mnyama mdogo anayewinda panya,high,A cat that hunts rats.
+swahili-ndege,Swahili,ndege,Ndege anaruka angani,Kiumbe chenye mabawa kinacharuka,high,A bird. Kiumbe keeps it from the aeroplane sense.
+swahili-simba,Swahili,simba,Simba ni mfalme wa msitu,Mfalme wa wanyama porini,high,"The lion, king of the animals."
+swahili-tembo,Swahili,tembo,Tembo ana mkonga mrefu,Mnyama mkubwa mwenye mkonga mrefu,high,"Elephant. Keeps mkonga (trunk), not mkono (arm)."
+swahili-mbuzi,Swahili,mbuzi,Mbuzi anakula majani,Mnyama mdogo mwenye pembe anayekula majani,high,A goat.
+swahili-kuku,Swahili,kuku,Kuku anaweza kutaga mayai,Ndege wa nyumbani anayetaga mayai,high,A chicken.
+swahili-panya,Swahili,panya,Panya anapenda chakula,Mnyama mdogo anayekula nafaka nyumbani,high,A rat or mouse.
+swahili-nguruwe,Swahili,nguruwe,Nguruwe anapenda matope,Mnyama anayependa matope,high,A pig.
+swahili-sungura,Swahili,sungura,Sungura anakimbia upesi,Mnyama mwenye masikio marefu anayekimbia upesi,high,A hare or rabbit.
+swahili-samaki,Swahili,samaki,Samaki anaishi majini,Kiumbe kinachoishi majini,high,A fish.
+swahili-nyoka,Swahili,nyoka,Nyoka anatambaa ardhini,Kiumbe kinachotambaa bila miguu,high,A snake.
+swahili-farasi,Swahili,farasi,Farasi anakimbia kwa kasi,Mnyama anayepandwa mgongoni,high,A horse you ride.
+swahili-kondoo,Swahili,kondoo,Kondoo ana manyoya mazuri,Mnyama mwenye manyoya manene,high,A sheep.
+swahili-chakula,Swahili,chakula,Chakula hiki ni kitamu,Tunakula ili tuwe na nguvu,high,Food.
+swahili-nyama,Swahili,nyama,Nyama ya ng'ombe ni nzuri,"Inapikwa na kuliwa, inatoka kwa mnyama",high,Meat.
+swahili-ugali,Swahili,ugali,Ugali ni chakula cha Afrika,Chakula kigumu cha unga wa mahindi,high,Stiff maize porridge.
+swahili-wali,Swahili,wali,Wali na mchuzi ni tamu,Mchele uliopikwa,high,"Cooked rice, distinct from uncooked mchele."
+swahili-mboga,Swahili,mboga,Mboga za majani ni muhimu,Majani na mazao yanayopikwa na kuliwa,high,Vegetables.
+swahili-mahindi,Swahili,mahindi,Mahindi yanakua shambani,Nafaka ya gunzi inayokua shambani,high,Maize.
+swahili-mayai,Swahili,mayai,Mayai ya kuku ni mazuri,Yanatagwa na kuku,high,Eggs.
+swahili-maziwa,Swahili,maziwa,Maziwa ya ng'ombe ni mazuri,Kinywaji cheupe kinachokamuliwa,high,Milk.
+swahili-chai,Swahili,chai,Chai ya asubuhi ni tamu,Kinywaji cha moto cha asubuhi,high,Tea.
+swahili-mkate,Swahili,mkate,Mkate na siagi ni tamu,"Chakula laini kilichookwa, kinakatwa vipande",high,Bread. Concord is on chakula.
+swahili-sukari,Swahili,sukari,Sukari inatia utamu,Inafanya vinywaji viwe vitamu,high,Sugar.
+swahili-mchuzi,Swahili,mchuzi,Mchuzi wa nyama unawaka,Kitoweo cha maji kinacholiwa pamoja na wali,high,Sauce or stew. Old clue said it burns (unawaka).
+swahili-ndizi,Swahili,ndizi,Ndizi ni tamu sana,Tunda refu tamu,high,A banana.
+swahili-embe,Swahili,embe,Embe ni tamu wakati wa kiangazi,"Tunda tamu, manjano ndani ukilipasua",high,A mango.
+swahili-mchele,Swahili,mchele,Mchele unapikwa na maji,Nafaka ya mpunga ambayo haijapikwa,high,"Uncooked rice, distinct from wali."
+swahili-mti,Swahili,mti,Mti huu una matunda,Mmea mkubwa wenye shina na majani,high,A tree.
+swahili-nchi,Swahili,nchi,Nchi yetu ni nzuri sana,"Mahali penye mipaka, watu wanapoishi",high,A country.
+swahili-mlima,Swahili,mlima,Mlima mrefu una theluji,Eneo la juu sana la ardhi,high,A mountain.
+swahili-mto,Swahili,mto,Mto unatiririka,Maji yanayopita bondeni,high,"River, matching the gloss. Mto can also mean pillow; this clue does not."
+swahili-jua,Swahili,jua,Jua linachomoza asubuhi,"Linatupa mwanga na joto, linachomoza asubuhi",high,The sun.
+swahili-mwezi,Swahili,mwezi,Mwezi unaonekana usiku,Unaonekana usiku ukimulika,med,The moon. Mwezi also means month.
+swahili-nyota,Swahili,nyota,Nyota zinaangaza usiku,Zinaangaza angani usiku,high,Stars.
+swahili-mvua,Swahili,mvua,Mvua inanyesha siku ya leo,Inanyesha kutoka mawinguni,high,"REVIEW: 'inanyesha siku ya leo' is stiff. 'Inanyesha' is the natural way to say it, and the headword is gone."
+swahili-moto,Swahili,moto,Moto unawaka jikoni,Unawaka na kupasha joto,high,Fire.
+swahili-upepo,Swahili,upepo,Upepo unavuma leo,Hewa inayovuma,high,Wind.
+swahili-bahari,Swahili,bahari,Bahari ina maji mengi,Maji mengi ya chumvi,high,The sea.
+swahili-msitu,Swahili,msitu,Msitu una miti mingi,Mahali penye miti mingi,high,A forest.
+swahili-ziwa,Swahili,ziwa,Ziwa lina maji baridi,Maji mengi yaliyozungukwa na nchi kavu,high,A lake.
+swahili-mbingu,Swahili,mbingu,Mbingu zina mawingu,"Mahali pa mawingu, juu yetu",high,The sky.
+swahili-ardhi,Swahili,ardhi,Ardhi hii ni nzuri,Tunakanyaga juu yake,high,The ground we walk on. The headword itself was only a low-priority confirm; this rewrite just removes the leak.
+swahili-mji,Swahili,mji,Mji mkubwa una watu wengi,Makazi makubwa yenye majengo mengi,high,A city or town.
+swahili-kijiji,Swahili,kijiji,Kijiji kidogo kina amani,"Makazi madogo, si mji mkubwa",high,"A village. Avoids vijijini, which would give the stem away."
+swahili-duka,Swahili,duka,Duka hili lina bidhaa nyingi,Mahali pa kununulia vitu,high,A shop.
+swahili-hospitali,Swahili,hospitali,Hospitali ina madaktari wengi,Mahali wagonjwa wanapopatiwa tiba,high,A hospital.
+swahili-kanisa,Swahili,kanisa,Kanisa lina waumini wengi,Mahali Wakristo wanaposali,high,A church.
+swahili-barabara,Swahili,barabara,Barabara hii ni ndefu,Njia pana inayopitiwa na magari,high,A road.
+swahili-soko,Swahili,soko,Soko lina bidhaa za kila aina,Mahali pa kuuza na kununua vyakula,high,A market.
+swahili-bandari,Swahili,bandari,Bandari ina meli nyingi,Mahali meli zinaposhusha mizigo,high,A port.
+swahili-msikiti,Swahili,msikiti,Msikiti una waumini wengi,Mahali Waislamu wanaposali,high,A mosque.
+swahili-kichwa,Swahili,kichwa,Kichwa changu kinauma,"Sehemu ya juu ya mwili, nywele ziko hapo",high,The head.
+swahili-moyo,Swahili,moyo,Moyo wangu unapiga nguvu,Unapiga ndani ya kifua,high,The heart.
+swahili-mkono,Swahili,mkono,Mkono wangu una nguvu,Unashika vitu nao,high,Hand or arm.
+swahili-mguu,Swahili,mguu,Mguu wangu unauma leo,Unatembea nao,high,Leg or foot.
+swahili-macho,Swahili,macho,Macho yangu yanaona vizuri,Tunaona navyo,high,Eyes.
+swahili-masikio,Swahili,masikio,Masikio yangu yanasikia,Tunasikia navyo,high,Ears.
+swahili-mdomo,Swahili,mdomo,Mdomo wangu unasema,Tunasema na kula nao,high,The mouth.
+swahili-pua,Swahili,pua,Pua yangu inanuka harufu,Tunanusa harufu nayo,high,The nose.
+swahili-tumbo,Swahili,tumbo,Tumbo langu linauma,Chakula kinaingia humo baada ya kumeza,high,The stomach.
+swahili-uso,Swahili,uso,Uso wake ni mzuri,Sehemu ya mbele ya kichwa,high,The face.
+swahili-meno,Swahili,meno,Meno yangu ni meupe,Yanatafuna chakula,high,Teeth.
+swahili-bega,Swahili,bega,Bega langu lina mzigo,Sehemu ya kubeba mzigo kando ya shingo,high,The shoulder.
+swahili-asubuhi,Swahili,asubuhi,Asubuhi tunaamka mapema,"Wakati tunaamka, kabla ya adhuhuri",high,Morning.
+swahili-mchana,Swahili,mchana,Mchana jua linachoma,Wakati jua linapokuwa juu,high,Midday or afternoon.
+swahili-jioni,Swahili,jioni,Jioni tunakaa pamoja,Wakati jua linapozama,high,Evening.
+swahili-usiku,Swahili,usiku,Usiku tunalala,"Wakati wa giza, tunalala",high,Night.
+swahili-leo,Swahili,leo,Leo ni siku nzuri,Siku hii ya sasa,high,Today.
+swahili-kesho,Swahili,kesho,Kesho tutaenda sokoni,Siku inayofuata,high,Tomorrow.
+swahili-jana,Swahili,jana,Jana tulikwenda shuleni,Siku iliyopita,high,Yesterday.
+swahili-mwaka,Swahili,mwaka,Mwaka huu una furaha,Miezi kumi na miwili,high,A year.
+swahili-wiki,Swahili,wiki,Wiki hii ina siku saba,Siku saba,high,A week.
+swahili-siku,Swahili,siku,Siku ya leo ni nzuri,Masaa ishirini na manne,high,A day.
+swahili-saa,Swahili,saa,Saa ngapi sasa hivi?,"Dakika sitini, au kifaa unachovaa mkono",med,"REVIEW: hour, clock, and time overlap. This covers an hour and a wristwatch. Confirm it is not too broad."
+swahili-upendo,Swahili,upendo,Upendo ni zawadi ya Mungu,Hisia ya kumpenda mtu,high,Love.
+swahili-heshima,Swahili,heshima,Heshima inastahili kutolewa,Staha unayompa mtu,high,Respect.
+swahili-utu,Swahili,utu,Utu ndio msingi wa maisha,Ubinadamu na heshima ya mtu,med,"REVIEW: do not gloss this as ubuntu, which is Nguni. Clue is humanity and dignity. Confirm the phrasing sounds natural."
+swahili-amani,Swahili,amani,Amani inahitajika kila mahali,Kuishi bila vita,high,Peace.
+swahili-nguvu,Swahili,nguvu,Nguvu zinatoka kwa Mungu,Uwezo wa kufanya kazi nzito,high,Strength.
+swahili-furaha,Swahili,furaha,Furaha inafanya moyo upige,Hisia inayokufanya ucheke,high,Joy.
+swahili-rafiki,Swahili,rafiki,Rafiki mwema ni hazina,Mtu unayecheza naye na kumwamini,high,A friend.
+swahili-imani,Swahili,imani,Imani ni nguvu ya roho,Kuamini kitu bila shaka,high,Faith or belief.
+swahili-umoja,Swahili,umoja,Umoja ni nguvu kubwa,Kuwa pamoja kama mmoja,high,Unity.
+swahili-huruma,Swahili,huruma,Huruma inaonyesha upole,Kumuonea mtu mwenye shida,high,Compassion.
+swahili-mlango,Swahili,mlango,Mlango unafunguka asubuhi,Unafunguliwa ili uingie nyumbani,high,A door.
+swahili-dirisha,Swahili,dirisha,Dirisha linaingiza mwanga,Linaleta mwanga ukutani,high,A window. Class 5 concord.
+swahili-kitanda,Swahili,kitanda,Kitanda changu ni laini,Unalala juu yake usiku,high,A bed.
+swahili-meza,Swahili,meza,Meza ina vitabu vingi,Juu yake tunaweka vyombo,high,A table.
+swahili-kiti,Swahili,kiti,Kiti kizuri kina starehe,Unakaa juu yake,high,A chair.
+swahili-sufuria,Swahili,sufuria,Sufuria inatumika kupikia,Chombo cha kupikia juu ya moto,high,A cooking pot.
+swahili-kikombe,Swahili,kikombe,Kikombe cha chai ni kidogo,Chombo kidogo cha kunywea,high,A cup.
+swahili-jiko,Swahili,jiko,Jiko linawaka kwa moto,Mahali pa kupikia,high,A stove.
+swahili-sahani,Swahili,sahani,Sahani ina chakula,Chakula kinawekwa juu yake,high,A plate.
+swahili-mkeka,Swahili,mkeka,Mkeka unalazwa chini,"Umesukwa, unawekwa chini",high,A woven mat.
+swahili-mbili,Swahili,mbili,Mbili ni nambari ya pili,Nambari inayofuata moja,high,Two.
+swahili-tatu,Swahili,tatu,Tatu ni nambari ya tatu,Nambari inayofuata mbili,high,Three.
+swahili-tano,Swahili,tano,Tano ni nambari ya tano,Vidole vya mkono mmoja,high,Five.
+swahili-sita,Swahili,sita,Sita ni nambari ya sita,Nambari inayofuata tano,high,Six.
+swahili-saba,Swahili,saba,Saba ni nambari ya saba,Nambari inayofuata sita,high,Seven.
+swahili-nane,Swahili,nane,Nane ni nambari ya nane,Nambari inayofuata saba,high,Eight.
+swahili-tisa,Swahili,tisa,Tisa ni nambari ya tisa,Nambari inayofuata nane,high,Nine.
+swahili-kumi,Swahili,kumi,Kumi ni nambari ya kumi,Vidole vya mikono miwili,high,Ten.
+swahili-ishirini,Swahili,ishirini,Ishirini ni mara mbili ya kumi,Mara mbili ya kumi,high,"Twenty. The old clue said this, then repeated the answer."
+swahili-thelathini,Swahili,thelathini,Thelathini ni mara tatu ya kumi,Mara tatu ya kumi,high,Thirty.
+swahili-elfu,Swahili,elfu,Elfu ni nambari kubwa sana,Magana kumi,high,REVIEW: the old clue only said a very big number. Ten hundreds is a thousand.
+zulu-umfowabo,Zulu,umfowabo,Umfowabo womuntu,Umfana womndeni wakhe,med,REVIEW: the old clue was circular. This matches the accepted umfowethu pattern (Umfana womndeni wakwethu) for his or her brother. Confirm wakhe rather than wabo.

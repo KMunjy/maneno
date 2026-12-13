@@ -1051,7 +1051,9 @@ function newPuzzle(langName,forceDaily=false){
 }
 
 /* ── helpers ── */
-/* A clue must not show its own answer: replace whole-word occurrences with a blank (219 data clues contain it). */
+/* A clue must not show its own answer: replace whole-word occurrences with a blank.
+   Safety net if a data clue still names itself. The 219 leaking clues are rewritten
+   in words.js as a draft (qa/clue-rewrites-2026-12-13.csv) pending native sign-off. */
 function clueText(p){const a=p.e[0].toLowerCase();return String(p.e[1]).split(/([^A-Za-z'’]+)/).map(w=>w.toLowerCase()===a?"＿＿＿":w).join("");}
 function wordKeys(p){const[dr,dc]=p.dir===AC?[0,1]:[1,0];return p.tok.map((_,i)=>CK(p.row+dr*i,p.col+dc*i));}
 function numMap(){const m=new Map();for(const p of puzzle.placements){const k=CK(p.row,p.col);if(!m.has(k))m.set(k,p.num);}return m;}

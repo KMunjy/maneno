@@ -1,8 +1,9 @@
 import { test, expect } from '@playwright/test';
 import { startGame } from './helpers';
 
-// Regression: 219 of 800 clues (Shona 97, Swahili 121, Zulu 1) contain the answer word itself,
-// e.g. MOMBE -> "Mombe inodya uswa". Clues must never show their own answer.
+// Regression: a displayed clue must never contain its own answer word.
+// 219 data clues (Shona 97, Swahili 121, Zulu 1) used to, e.g. MOMBE -> "Mombe inodya uswa".
+// Those are rewritten in words.js as a draft pending native sign-off; this still guards the UI.
 test('no clue shown in the clue lists contains its own answer', async ({ page }) => {
   await startGame(page);
   for (const L of ['Shona', 'Swahili', 'Zulu']) {
