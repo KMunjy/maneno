@@ -26,7 +26,7 @@ test('UAT walkthrough — capture every acceptance outcome', async ({ page }, in
   // 1 — First-run onboarding (capture BEFORE dismissing)
   const errors: string[] = [];
   page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });
-  await page.goto('/play.html');
+  await page.goto('play.html'); // relative, so the live project baseURL keeps the /maneno/ subpath
   await optional('onboarding modal', async () => {
     await expect(page.locator('#onboardModal')).toBeVisible({ timeout: 4000 });
     await shot('onboarding');
