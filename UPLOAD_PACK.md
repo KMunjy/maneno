@@ -13,13 +13,20 @@ Play Console ($25) and Apple Developer ($99/yr) accounts are approved. Field →
 | Copy char limits | short 69/80 · subtitle 28/30 · keywords 92/100 ✓ |
 | privacy.html · assetlinks.json · play.html | all HTTP **200** ✓ |
 
-## ⚠️ ONE thing to do during Play upload (don't skip)
-New Play apps auto-enroll in **Play App Signing**: Google generates its *own* app-signing key
-and re-signs your bundle. The fingerprint above is your **upload** key — Google's **app-signing**
-key fingerprint is different. After you upload the first AAB:
-1. Play Console → **Setup → App integrity → App signing** → copy the **"SHA-256 certificate fingerprint"**.
-2. Send it to me → I add it as a *second* entry in `assetlinks.json` and push.
-3. Without this, the installed Android app shows the browser URL bar (asset-link check fails).
+## ⚠️ Why the Android app still shows the address bar
+
+Checked 2026-12-13 against the live site. Two separate things fail Digital Asset Links, and either one is enough to leave the browser bar up. The package name in `.well-known/assetlinks.json` is `com.kmunjy.maneno`, which matches the app id. The manifest `start_url` is `play.html` (inside `scope`) and `display` is `standalone`. Those are fine. They are not the cause.
+
+**1. Android never sees this file on GitHub Pages.** Asset links are fetched from the **origin root**, `https://kmunjy.github.io/.well-known/assetlinks.json`. That URL is **404**. This repo is a project site, so the file is only published at `https://kmunjy.github.io/maneno/.well-known/assetlinks.json` (HTTP 200, `Content-Type: application/json`, no redirect). A project Pages repo cannot serve the user-domain root. The TWA was initialized from `https://kmunjy.github.io/maneno/manifest.json`, so its host is `kmunjy.github.io`.
+
+What you need to do: host the PWA on an origin you control at the root (the Vercel project in `DEPLOY.md`, or a custom domain), **or** publish this same `assetlinks.json` from the `kmunjy.github.io` user site. Then point the TWA at that origin. Do not expect a path under `/maneno/` to satisfy the check.
+
+**2. The fingerprint in the file is the upload key, not the Play signing key.** It matches the upload cert documented above (`B1:53:81:1D:…`). New Play apps are re-signed by Google. The installed app's certificate is the **App signing** key, and that SHA-256 is not in this file. It is not something that can be derived here.
+
+After the first AAB upload:
+1. Play Console → **Setup → App integrity → App signing** → copy the **"SHA-256 certificate fingerprint"** (App signing, not Upload).
+2. Add it as a second fingerprint on the asset-links file that is actually served at `https://<the TWA host>/.well-known/assetlinks.json`.
+3. Until both the file location and that fingerprint are right, the installed app keeps the URL bar.
 
 ---
 

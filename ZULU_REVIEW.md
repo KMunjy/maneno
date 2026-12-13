@@ -40,8 +40,10 @@ These affect the pronunciation hint display only, never the answer or grid.
 
 ## How to graduate Zulu out of Beta
 Once a native/fluent speaker has reviewed the full list and is satisfied:
-1. In `web/index.html`, find the `Zulu` entry and remove the `beta:true` marker / "Beta" label wiring (search "Beta").
-2. Update the language `<option>` label if it shows "(Beta)".
+1. In `words.js`, on the Zulu entry, remove `beta:true`. The language menu in `play.html` adds "(Beta)" from that flag, so the option label updates on its own.
+2. In `index.html`, remove the hardcoded `<span class="beta">BETA</span>` on the Zulu pill.
 3. Commit: `feat(crossword): graduate Zulu out of Beta after native review`.
+
+There is no `web/index.html`. Do not do this until a native speaker has signed off.
 
 Tell me "graduate Zulu" once you've reviewed and I'll make the change.

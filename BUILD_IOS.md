@@ -17,11 +17,13 @@ Android TWA. One codebase → three targets. The Xcode project lives **outside t
 
 ## To re-sync after any web change
 ```bash
-cp /Users/kmunj/maneno/*.html /Users/kmunj/maneno/*.js /Users/kmunj/maneno-ios/www/
+cp /Users/kmunj/maneno/*.html /Users/kmunj/maneno/*.js /Users/kmunj/maneno/*.png /Users/kmunj/maneno/manifest.json /Users/kmunj/maneno-ios/www/
 cd /Users/kmunj/maneno-ios && LANG=en_US.UTF-8 npx cap copy ios   # copy only (no xcodebuild)
 ```
 > Use `cap copy` not `cap sync` here: `sync` calls `xcodebuild` for version detection, which
 > needs full Xcode. `copy` just refreshes the bundled web assets and always works.
+> The copy includes the root icons and `manifest.json`. HTML and JS alone would leave the
+> iOS bundle on the previous icons and manifest.
 
 ## Final steps **[YOU — needs full Xcode + Apple Developer account]**
 1. Install **Xcode** from the Mac App Store (free, ~7 GB). This box currently has only

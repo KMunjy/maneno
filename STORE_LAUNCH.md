@@ -35,9 +35,15 @@ accepts it via a **Trusted Web Activity** wrapper — no rewrite.
    bubblewrap init --manifest https://kmunjy.github.io/maneno/manifest.json
    bubblewrap build        # produces app-release-signed.aab + assetlinks.json
    ```
-2. **Digital Asset Links**: put the generated `assetlinks.json` at
-   `/.well-known/assetlinks.json` on the site (proves you own the URL → hides the
-   browser bar). One commit; automatable.
+2. **Digital Asset Links**: the file in this repo (`.well-known/assetlinks.json`) is only
+   enough when the site is the **origin root**. Android fetches
+   `https://<host>/.well-known/assetlinks.json`, not a project subpath. On GitHub Pages,
+   `https://kmunjy.github.io/.well-known/assetlinks.json` is 404; the copy under `/maneno/`
+   is never consulted, so the TWA keeps the address bar. Host the PWA at a root
+   (Vercel or a custom domain) or also publish the file from the `kmunjy.github.io` user
+   site. The fingerprint in the repo is the **upload** key. After the first Play upload,
+   add the **App signing** SHA-256 from Play Console → Setup → App integrity → App signing.
+   See `UPLOAD_PACK.md`.
 3. **Play Console** **[YOU]**: create app → upload the `.aab` to *Internal testing*
    first, then *Production*.
 4. **Store listing** (copy below) + **Data safety form** — answers are trivial because
